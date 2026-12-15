@@ -1,12 +1,9 @@
-<img src="./sunset.svg" width="100%" alt="Hello, world! I'm mousavicode. I work with Python, JavaScript, HTML and CSS.">
+<img src="./twilight.svg" width="100%" alt="mousavicode — Desktop apps and Persian web interfaces">
 
-## Selected projects
+<img src="./toolkit.svg" width="100%" alt="Toolkit — Python, JavaScript, HTML5, CSS3, Electron, Node.js, Tkinter, openpyxl, PyInstaller, RTL Design">
 
-<img src="./invoice.svg" alt="" width="24" align="absmiddle"> **[Invoice Maker](https://github.com/mousavicode/invoice-maker)**  
-Create, manage and export invoices in the browser.
+<a href="https://github.com/mousavicode/invoice-maker"><img src="./project1.svg" width="100%" alt="Invoice Maker — Print invoices or export PDFs. ELECTRON  /  NODE.JS"></a>
 
-<img src="./calculator.svg" alt="" width="24" align="absmiddle"> **[Accounting Module](https://github.com/mousavicode/Accounting-module)**  
-A desktop accounting tool built with Python and Tkinter.
+<a href="https://github.com/mousavicode/Accounting-module"><img src="./project2.svg" width="100%" alt="Accounting Module — Tax calculations and Excel reports. PYTHON  /  TKINTER  /  OPENPYXL"></a>
 
-<img src="./browser.svg" alt="" width="24" align="absmiddle"> **[Subcenter](https://github.com/mousavicode/subcenter-site)**  
-A website built with HTML, CSS and JavaScript.
+<a href="https://github.com/mousavicode/subcenter-site"><img src="./project3.svg" width="100%" alt="Subcenter — Persian storefront and demo cart. HTML  /  CSS  /  JAVASCRIPT"></a>
